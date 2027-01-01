@@ -12,6 +12,6 @@
   "devDependencies": {
     "cypress": "^16.4.0",
     "cypress-mochawesome-reporter": "^5.0.0",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.3"
   }
 }
